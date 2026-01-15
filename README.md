@@ -1,16 +1,76 @@
-# React + Vite
+# CloudZappy Internal Operations Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An **internal operations and analytics dashboard** built for **CloudZappy** using **React + Vite**.  
+This project simulates a real-world **company control panel** used by teams to manage **clients, projects, cloud infrastructure, support tickets, and performance metrics**.
 
-Currently, two official plugins are available:
+It represents the type of dashboard used by **cloud service providers, SaaS companies, and IT service firms** to run their day-to-day operations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 What this dashboard does
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This dashboard is designed for:
+- Operations teams  
+- Project managers  
+- Cloud engineers  
+- Support teams  
 
-## Expanding the ESLint configuration
+It allows them to:
+- Track **clients and active projects**
+- Monitor **cloud infrastructure & costs**
+- View **support tickets**
+- Analyze **business performance**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📊 Features
+
+- **Admin Dashboard UI** for CloudZappy internal teams  
+- **KPI Cards** — Clients, Projects, Cloud Spend, Support Tickets  
+- **Modern SaaS Layout** — Sidebar, top bar, analytics panels  
+- **Fully Responsive Design**  
+- **Reusable UI Components**  
+- **Clean, scalable folder structure**
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** React (Vite)  
+- **Styling:** Tailwind CSS  
+- **Charts:** Recharts  
+- **State & UI:** Modern React hooks  
+- **Build Tool:** Vite  
+
+---
+
+## 📦 Installation & Setup
+
+To run this project locally:
+
+1. **Clone the repository**
+```bash```
+git clone https://github.com/abhishekdp99/cloudzappy-admin-dashboard
+
+2. **Go into the project**
+```bash```
+cd cloudzappy-dashboard
+
+3. **Install dependencies**
+```bash```
+npm install
+
+4. **Start the development server**
+```bash```
+npm run dev
+
+5. **Open in Browser**
+http://localhost:5173
+
+
+👤 Author
+
+Abhishek
+GitHub: https://github.com/abhishekdp99
+
+Built with ❤️ as a real-world cloud operations dashboard
